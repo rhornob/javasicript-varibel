@@ -1,7 +1,7 @@
 //javaScript  operator
 /* Arithememtic Operator */
 
-let a = 10;
+/*let a = 10;
 let b = 20;
 let c = a % b;
 
@@ -14,4 +14,7 @@ if (number % 2 === 0) {
     console.log(`${number} is even number`);
 } else {
     console.log(`${number} is odd number`);
-}
+}*/
+ /* com
+
+
